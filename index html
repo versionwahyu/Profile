@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Biodata</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+    text-align:center;
+}
+
+h1{
+    margin-top:20px;
+    letter-spacing:3px;
+}
+
+/* SLIDER */
+.slider{
+    width:300px;
+    margin:30px auto;
+    position:relative;
+}
+
+.slider input{
+    display:none;
+}
+
+.slides{
+    display:flex;
+    width:300%;
+    transition:0.5s;
+    overflow:hidden;
+    border-radius:20px;
+}
+
+.slide{
+    width:100%;
+    position:relative;
+    background:rgba(255,255,255,0.1);
+    border-radius:20px;
+}
+
+.slide img{
+    display:block;
+    border-radius:20px 20px 0 0;
+}
+
+/* BIODATA PER FOTO */
+.info{
+    padding:12px;
+    font-size:14px;
+    text-align:left;
+}
+
+.info p{
+    margin:6px 0;
+}
+
+/* POSISI SLIDE */
+#s1:checked ~ .slides{margin-left:0;}
+#s2:checked ~ .slides{margin-left:-100%;}
+#s3:checked ~ .slides{margin-left:-200%;}
+
+/* TOMBOL */
+.nav{
+    margin-top:15px;
+}
+
+.nav label{
+    background:white;
+    color:black;
+    padding:8px 14px;
+    margin:4px;
+    border-radius:50%;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.nav label:hover{
+    background:#ffcc70;
+}
+</style>
+</head>
+
+<body>
+
+<h1>BIODATA</h1>
+
+<div class="slider">
+
+    <input type="radio" name="slide" id="s1" checked>
+    <input type="radio" name="slide" id="s2">
+    <input type="radio" name="slide" id="s3">
+
+    <div class="slides">
+
+        <!-- FOTO 1 -->
+        <div class="slide">
+            <img src="./aset/bos.jpg" width="300" height="300">
+            <div class="info">
+                <p><b>Nama:</b> Crescent Lord</p>
+                <p><b>Umur:</b> 100</p>
+                <p><b>info:</b> Mutasi pertama</p>
+            </div>
+        </div>
+
+        <!-- FOTO 2 -->
+        <div class="slide">
+            <img src="./aset/boss.jpg" width="300" height="300">
+            <div class="info">
+                <p><b>Nama:</b> Crescent Lord</p>
+                <p><b>Umur:</b> 150</p>
+                <p><b>info:</b> Mutasi kedua</p>
+            </div>
+        </div>
+
+        <!-- FOTO 3 -->
+        <div class="slide">
+            <img src="./aset/bosss.jpg" width="300" height="300">
+            <div class="info">
+                <p><b>Nama:</b> Crescent Lord</p>
+                <p><b>Umur:</b> 200</p>
+                <p><b>info:</b> Mutasi ketiga</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="nav">
+        <label for="s1">1</label>
+        <label for="s2">2</label>
+        <label for="s3">3</label>
+    </div>
+
+</div>
+
+<footer style="margin:30px 0; font-size:12px; opacity:0.7;">
+    © 2026 | Website Biodata
+</footer>
+
+</body>
+</html>
